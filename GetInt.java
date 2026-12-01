@@ -12,6 +12,10 @@ public class GetInt {
 
         int firstMoreThan=result.orElse(0);
 
-        if()
+        if(firstMoreThan>0){
+            System.out.println("Prvni cislo vetsi nez 20 je: "+firstMoreThan);
+        }else {
+            System.out.println("Zadne cosli neni vetsi nez 20 a vracim: "+firstMoreThan);
+            }
         }
     }
