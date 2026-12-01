@@ -6,7 +6,7 @@ public class LargestSize {
         List<Long> sizes = List.of(120L, 450L, 80L, 900L);
 
         OptionalLong max=sizes.stream()
-                .mapToLong()
+                .mapToLong(n-> n)
                 .max();
 
         long result= max.orElse(-1);
