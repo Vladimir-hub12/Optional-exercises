@@ -10,10 +10,8 @@ public class GetInt {
                 .filter(n->n>20)
                 .findFirst();
 
-        int firstMoreThan;
-        if(result.isPresent()){
-            firstMoreThan= result.orElse(0);
-            System.out.println("Prvni cislo v seznamu vetsi nez 20 je: "+firstMoreThan);
+        int firstMoreThan=result.orElse(0);
+
+        if()
         }
     }
-}
