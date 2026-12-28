@@ -13,12 +13,7 @@ public class ConvertFileNameList {
 
         List<Optional<String>> result=convertFilenameList(files);
         result.stream()
-                .map(n-> {
-                    if(n.isPresent()){
-                       return n.get();
-                    }
-                    return n.orElse("Nazev souboru chybi.");
-                })
+                .map(n->n.orElse("Nazev souboru chybi."))
                 .forEach(System.out::println);
     }
     public  static List<Optional<String>> convertFilenameList(List<String> files){
