@@ -13,7 +13,7 @@ public class FindFirstLargerOptionalNullSelect {
         sizes.add(700L);
 
         Optional<Long> result=findFirstLarger(sizes);
-        System.out.println(result.get());
+        System.out.println(result);
     }
     public static Optional<Long> findFirstLarger(List<Long> sizes){
         return sizes.stream()
