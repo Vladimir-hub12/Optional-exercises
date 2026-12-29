@@ -1,0 +1,3 @@
+Zpracovávám soubor: Program.java
+Zpracovávám soubor: Test.java
+Zpracovávám soubor: Calculator.java
